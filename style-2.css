@@ -1,0 +1,272 @@
+/* -------------------------------------------------- */
+/* PAGE FOURNISSEUR*/
+/* -------------------------------------------------- */
+
+.bloc-fournisseur {
+  margin-top: 20px;
+}
+.boutons {
+    display: flex;
+    justify-content: flex-end; 
+    margin-bottom: 15px;      
+    padding-right: 5px;    
+    margin-right: 45px;   
+}
+.btn-ajouter {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #5cb85c;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+     border: 1px solid #000000;
+}
+
+.btn-ajouter:hover {
+    background-color: #4cae4c;
+}
+
+.btn-ajouter {
+  background-color: #5cb85c;
+  color: white;
+  padding: 8px 14px;
+}
+.suivi-financier-title {
+  color: #438EB9;;
+  text-align: center;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.nom-fournisseur {
+  color: #d9534f;
+  font-weight: bold;
+  margin-left: 6px;
+}
+
+#renouvellement {
+    font-size: 2rem;   
+    font-weight: 700;    
+}
+
+
+.ligne-internes {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.ligne-internes .bloc-interne {
+  flex: 1;
+}
+
+.bloc-interne {
+  width: 95%;       
+  background: none;   
+  border: none;
+  padding: 0;
+  border: none;
+  margin:  20px auto; 
+}
+
+.bloc-renouvellement {
+  width: 50%;
+  margin: 0 auto 25px auto;
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  border: 1px solid #ddd;
+}
+
+.bloc-gauche-renouvellement {
+  background: #438EB9; 
+  color: white;
+  padding: 12px 15px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap; 
+  font-size: 20px;
+}
+
+.bloc-droite-renouvellement {
+  flex: 1; 
+  background: white;
+  color: #d9534f; 
+  padding: 12px 15px;
+  font-weight: bold;
+  border-left: 2px solid #ddd;
+  text-align: center;
+  font-size: 24px;
+}
+
+
+
+.bloc-droite-renouvellement i {
+  margin-right: 8px;
+  color: white;
+}
+
+.table-suivi-financier {
+  width: 100%;
+  table-layout: fixed; 
+  border-collapse: collapse;
+}
+
+
+.table-suivi-financier thead {
+  background:#438EB9;
+  overflow: hidden;
+}
+
+.table-suivi-financier thead th {
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.table-suivi-financier thead th i {
+  color: white;
+  margin-right: 5px;
+}
+
+
+.table-suivi-financier tbody td {
+  background: #fff7c2; 
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.table-suivi-financier th, .table-suivi-financier td 
+{ border: 1px solid #ccc; 
+  padding: 6px; 
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    width: 500px;
+    max-width: 95%;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.modal-header {
+    background: #438EB9;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.field-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.field-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.field-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.field-group input, .field-group textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.field-group textarea {
+    resize: none; 
+    overflow-y: auto;
+  }
+  
+  .field-group input[type="file"] {
+    padding: 5px;
+    border: 1px solid #ccc;
+    background: #f9f9f9;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.field-group label {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.modal-footer {
+    background: #f4f4f4;
+    padding: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn-valider,
+.btn-annuler {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: bold !important;
+    font-size: 13px !important; 
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    text-transform: none; 
+    border: 1px solid #000000 !important;
+}
+
+.btn-valider {
+    background-color: #5cb85c;
+    color: white;
+    padding: 8px 14px;
+}
+
+.btn-annuler {
+    background-color: #d9534f;
+    color: white;
+    padding: 8px 14px;
+}
